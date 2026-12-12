@@ -1,0 +1,8 @@
+node_modules/
+*.gguf
+.env*
+*.log
+*.jsonl
+audit.json
+envelopes.json
+sent.json
